@@ -1,0 +1,5 @@
+newmtl B2Material
+Ka 0.1 0.1 0.1
+Kd 0.05 0.05 0.05
+Ks 0.1 0.1 0.1
+illum 2

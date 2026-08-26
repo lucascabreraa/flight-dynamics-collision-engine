@@ -1,0 +1,219 @@
+# Blender 4.5.2 LTS MTL File: 'AIM_120_C_[1.0].blend'
+# www.blender.org
+
+newmtl Black_plastic
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/plastic_diffuse.jpg
+map_Ks C:/plastic_specular.jpg
+map_Bump -bm 1.000000 C:/plastic_normal_opengl.jpg
+
+newmtl Brown_painted_lightly_scratch_metal
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/metal_brown_diffuse.jpg
+map_Ks C:/metal_specular.jpg
+map_refl C:/metal_metallic.jpg
+map_Bump -bm 1.000000 C:/metal_normal_opengl.jpg
+
+newmtl Edge_Wear_White
+Ka 0.900000 0.900000 0.900000
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Ns C:/metal-smudge-smoothness-0.jpg
+
+newmtl Forged_Iron
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Ns C:/Medieval_Forged_Iron_07302024_roughness.jpg
+
+newmtl Light_grey_marble
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/marble02_diffuse.jpg
+map_Ns C:/marble02_roughness.jpg
+map_Bump -bm 1.000000 C:/marble02_normal_opengl.jpg
+
+newmtl M
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.457542 0.457542 0.457542
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Bump -bm 0.300000 C:/Users/ZORD/OneDrive/AppData/Local/Microsoft/Windows/INetCache/AppData/Local/Microsoft/Windows/INetCache/IE/OneDrive/سطح المكتب/saxroixq_1.jpg
+
+newmtl MAIN
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Ns C:/1metal_texture_big_100405000.jpg
+
+newmtl Material
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Material.001
+Ns 250.000000
+Ka 0.263636 0.263636 0.263636
+Kd 0.403983 0.432415 0.524572
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+
+newmtl Material.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+
+newmtl Material.005
+Ns 142.334717
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.331818
+illum 9
+
+newmtl Orange_painted_lightly_scratched_metal
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/metal_orange_diffuse.jpg
+map_Ks C:/metal_specular.jpg
+map_refl C:/metal_metallic.jpg
+map_Bump -bm 1.000000 C:/metal_normal_opengl.jpg
+
+newmtl Red_damaged_paint_metal
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+
+newmtl Rough_silver_metal
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/metal52_diffuse.jpg
+map_refl C:/metal52_metalness.jpg
+map_Bump -bm 1.000000 C:/metal52_opengl_normal.jpg
+
+newmtl Very_scratched_silver_metal
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/metal_scratched_diffuse.jpg
+map_Ks C:/metal_scratched_specular.jpg
+map_refl C:/metal_scratched_metallic.jpg
+map_Bump -bm 1.000000 C:/metal_scratched_normal_opengl.jpg
+
+newmtl White_painted_lightly_scratched_metal
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/metal_white_diffuse.jpg
+map_Ks C:/metal_specular.jpg
+map_refl C:/metal_metallic.jpg
+map_Bump -bm 10.000000 C:/metal_normal_opengl.jpg
+
+newmtl White_painted_peeling_rusty_metal
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/metal01_white_diffuse.jpg
+map_Ks C:/metal_specular.jpg
+map_refl C:/metal_metallic.jpg
+map_Bump -bm 1.000000 C:/metal_normal_opengl.jpg
+
+newmtl Yellow_painted_metal
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/metal02_diffuse.jpg
+map_Ks C:/metal_specular.jpg
+map_refl C:/metal_metallic.jpg
+map_Bump -bm 1.000000 C:/metal_normal_opengl.jpg
+
+newmtl emission
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+
+newmtl metal
+Ka 1.000000 1.000000 1.000000
+Kd 0.025954 0.054152 0.003910
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Ns C:/1metal_texture_big_100405001.jpg

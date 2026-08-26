@@ -1,0 +1,48 @@
+#
+# Wavefront material file: d:\backup\gotovi modeli\eagle\eagle\eagle-obj.mtl
+#
+# Converted by the PolyTrans geometry converter from Okino Computer Graphics, Inc.
+# Date/time of export: 02/23/2006 18:48:43
+#
+# Bounding box of geometry = (-327.215,46.7991,-60.9959) to (309.575,140.033,273.065).
+
+newmtl default
+	Ns 32
+	d 1
+	illum 2
+	Kd 0.4 0.4 0.4
+	Ks 0.7 0.7 0.7
+	Ka 0.3 0.3 0.3
+
+newmtl Material__sub___0
+	Ns 20
+	d 1
+	illum 2
+	Kd 0 0 0
+	Ks 0.567 0.567 0.567
+	Ka 0.588 0.588 0.588
+
+newmtl Material__sub___1
+	Ns 20
+	d 1
+	illum 2
+	Kd 0.576471 0.521569 0.152941
+	Ks 0.567 0.567 0.567
+	Ka 0.588 0.588 0.588
+
+newmtl claws
+	Ns 26
+	d 1
+	illum 2
+	Kd 0.105882 0.105882 0.105882
+	Ks 0.495 0.495 0.495
+	Ka 0.105882 0.105882 0.105882
+
+newmtl eagle
+	Ns 3
+	d 1
+	illum 2
+	Kd 0.45 0.25 0.1
+	Ks 0.108 0.108 0.108
+	Ka 0.541176 0.541176 0.541176
+
